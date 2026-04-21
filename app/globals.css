@@ -1,17 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #f5efe5;
-  --bg-strong: #efe2cf;
-  --surface: rgba(255, 251, 245, 0.8);
-  --surface-strong: rgba(255, 248, 238, 0.96);
-  --border: rgba(80, 48, 24, 0.12);
-  --text: #20140b;
-  --muted: #6e5848;
-  --accent: #b65a2d;
-  --accent-strong: #8b3d1d;
+  --bg: #fff8ed;
+  --bg-strong: #ffe8d7;
+  --surface: rgba(255, 255, 255, 0.48);
+  --surface-strong: rgba(255, 255, 255, 0.66);
+  --surface-soft: rgba(255, 255, 255, 0.34);
+  --border: rgba(155, 101, 60, 0.12);
+  --text: #26160f;
+  --muted: #715f57;
+  --accent: #ff6a45;
+  --accent-strong: #eb5036;
   --success: #2f7a59;
   --danger: #b73f2c;
+  --shadow: 0 24px 80px rgba(176, 103, 52, 0.14);
 }
 
 * {
@@ -21,9 +23,10 @@
 html {
   min-height: 100%;
   background:
-    radial-gradient(circle at top left, rgba(237, 169, 84, 0.3), transparent 30%),
-    radial-gradient(circle at top right, rgba(191, 101, 59, 0.22), transparent 28%),
-    linear-gradient(180deg, #f6efe4 0%, #f0e5d6 55%, #ede0d0 100%);
+    radial-gradient(circle at 0% 15%, rgba(255, 212, 176, 0.9), transparent 30%),
+    radial-gradient(circle at 100% 0%, rgba(255, 192, 163, 0.55), transparent 28%),
+    radial-gradient(circle at 80% 85%, rgba(202, 222, 255, 0.36), transparent 22%),
+    linear-gradient(145deg, #fffaf0 0%, #fff3e7 40%, #ffe8db 100%);
 }
 
 body {
@@ -31,9 +34,9 @@ body {
   margin: 0;
   color: var(--text);
   background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.28), transparent 32%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.18), transparent 40%);
-  font-family: Arial, Helvetica, sans-serif;
+    linear-gradient(135deg, rgba(255, 255, 255, 0.36), transparent 32%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.2), transparent 40%);
+  font-family: var(--font-body), "PingFang SC", "Hiragino Sans GB", sans-serif;
 }
 
 a {
@@ -46,5 +49,5 @@ button {
 }
 
 ::selection {
-  background: rgba(182, 90, 45, 0.18);
+  background: rgba(255, 106, 69, 0.2);
 }

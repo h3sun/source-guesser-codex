@@ -1,5 +1,16 @@
 import type { Metadata } from "next";
+import { Manrope, Noto_Sans_SC } from "next/font/google";
 import "./globals.css";
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  variable: "--font-display",
+});
+
+const notoSansSc = Noto_Sans_SC({
+  subsets: ["latin"],
+  variable: "--font-body",
+});
 
 export const metadata: Metadata = {
   title: "来源猜猜看",
@@ -13,8 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      
-      <body>{children}</body>
+      <body className={`${manrope.variable} ${notoSansSc.variable}`}>{children}</body>
     </html>
   );
 }

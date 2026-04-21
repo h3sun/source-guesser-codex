@@ -66,6 +66,14 @@ export function QuizExperience({ initialItems, sourcePair }: QuizExperienceProps
     setCurrentIndex((value) => value - 1);
   };
 
+  const handleNextNavigation = () => {
+    if (currentIndex >= totalQuestions - 1 || !selectedSourceId) {
+      return;
+    }
+
+    setCurrentIndex((value) => value + 1);
+  };
+
   const handleRestart = () => {
     setCurrentIndex(0);
     setAnswers({});
@@ -215,7 +223,7 @@ export function QuizExperience({ initialItems, sourcePair }: QuizExperienceProps
               {sourcePair.name}
             </p>
             <h1 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-              先读题，再锁定答案，最后统一复盘。
+              读帖子，猜来源。
             </h1>
           </div>
 
@@ -268,17 +276,7 @@ export function QuizExperience({ initialItems, sourcePair }: QuizExperienceProps
                   >
                     {optionLabels[index] ?? index + 1}
                   </span>
-                  <div>
-                    <div
-                      className={[
-                        "text-xs uppercase tracking-[0.22em]",
-                        isPicked ? "text-[#eadbc8]" : "text-[var(--muted)]",
-                      ].join(" ")}
-                    >
-                      选项
-                    </div>
-                    <div className="mt-1 text-2xl font-semibold">{sourcePair.labels[sourceId]}</div>
-                  </div>
+                  <div className="text-2xl font-semibold">{sourcePair.labels[sourceId]}</div>
                 </div>
               </button>
             );
@@ -298,6 +296,19 @@ export function QuizExperience({ initialItems, sourcePair }: QuizExperienceProps
             ].join(" ")}
           >
             上一题
+          </button>
+          <button
+            type="button"
+            onClick={handleNextNavigation}
+            disabled={currentIndex >= totalQuestions - 1 || !selectedSourceId}
+            className={[
+              "inline-flex rounded-full px-5 py-3 text-sm font-semibold",
+              currentIndex >= totalQuestions - 1 || !selectedSourceId
+                ? "cursor-not-allowed border border-[var(--border)] bg-white/40 text-[var(--muted)]"
+                : "border border-[var(--border)] bg-white/75 text-[var(--text)]",
+            ].join(" ")}
+          >
+            下一题
           </button>
         </div>
       </section>
