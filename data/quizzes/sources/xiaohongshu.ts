@@ -1,0 +1,27 @@
+import { type QuizItem } from "@/lib/types";
+
+export const xiaohongshuQuizItems: QuizItem[] = [
+  { id: "xhs-1", sourceId: "xiaohongshu", title: "治愈书单", difficulty: "easy", snippet: "答应我，压力大的程序员一定要去看！治愈哭！", explanation: "“答应我”“一定要去看”“治愈哭”都是小红书高频安利语气，情绪价值和种草感都很强。" },
+  { id: "xhs-2", sourceId: "xiaohongshu", title: "提高代谢", difficulty: "easy", snippet: "减肥最快的方法，就是提高代谢。15个方法建议收藏。瘦了30斤才知道提高代谢有多重要。", explanation: "“建议收藏”“瘦了30斤才知道”这种结果导向和清单式表达，非常符合小红书干货帖风格。" },
+  { id: "xhs-3", sourceId: "xiaohongshu", title: "洗澡变美日常", difficulty: "easy", snippet: "沉浸式洗澡｜夫妻晚间变美日常。", explanation: "“沉浸式”是平台高频词，把日常生活场景和变美目标绑定，也是典型的小红书生活方式内容。" },
+  { id: "xhs-4", sourceId: "xiaohongshu", title: "纸杯蛋糕", difficulty: "easy", snippet: "一口一个Kitty迷你纸杯蛋糕，太太太可爱辣。", explanation: "叠词、语气词和高颜值甜品内容都很小红书，整体是明显的可爱系分享口吻。" },
+  { id: "xhs-5", sourceId: "xiaohongshu", title: "剩菜盲盒", difficulty: "medium", snippet: "剩菜盲盒狂赚上亿！国内复制可行吗？", explanation: "夸张标题配合“可行吗”的创业讨论方式，很像小红书搞钱和商业观察赛道的内容包装。" },
+  { id: "xhs-6", sourceId: "xiaohongshu", title: "冰岛955", difficulty: "hard", snippet: "冰岛955，工作没意义。", explanation: "文本很短，但“955”和反卷、追求生活质量的表达组合，仍然带有小红书职场感悟内容的气质。" },
+  { id: "xhs-7", sourceId: "xiaohongshu", title: "春季穿搭", difficulty: "easy", snippet: "春天穿什么｜提供一些穿衣服的灵感。", explanation: "“春天穿什么”“提供灵感”是小红书穿搭帖的标准句式，生活方式属性很强。" },
+  { id: "xhs-8", sourceId: "xiaohongshu", title: "北极旅行", difficulty: "medium", snippet: "疫情后，我一个人花2w去北极玩了12天｜挪威。", explanation: "具体花费、天数和目的地组合成强体验型旅行标题，这很符合小红书旅行内容的写法。" },
+  { id: "xhs-9", sourceId: "xiaohongshu", title: "如院前十餐厅", difficulty: "medium", snippet: "杭州如院跻身亚洲前十餐厅。米其林二星杭帮菜，亚洲第10餐厅。", explanation: "探店内容配合米其林和亚洲排名背书，很符合小红书高端餐饮种草笔记的写法。" },
+  { id: "xhs-10", sourceId: "xiaohongshu", title: "波点裙穿搭", difficulty: "easy", snippet: "波点裙的一衣多穿！收藏啦。", explanation: "“一衣多穿”“收藏啦”都是小红书穿搭内容里的高频表达。" },
+  { id: "xhs-11", sourceId: "xiaohongshu", title: "中式变美", difficulty: "easy", snippet: "中式变美tip！每天拍骨5分钟。养气又补血，更适合中国女生的变美技巧。", explanation: "变美、tip、适合中国女生，这些都是小红书典型的干货种草语气。" },
+  { id: "xhs-12", sourceId: "xiaohongshu", title: "韩女漂亮水", difficulty: "easy", snippet: "自制韩女漂亮水。大小姐去肿肿的诀窍我来迟了！", explanation: "“韩女”“漂亮水”“去肿”都是平台热门审美和护肤热词，辨识度很高。" },
+  { id: "xhs-13", sourceId: "xiaohongshu", title: "樱花古寺", difficulty: "medium", snippet: "西湖边小众樱花古寺，下雨落樱反而更美！", explanation: "小众打卡地加审美表达，是小红书旅行和城市漫游内容的典型风格。" },
+  { id: "xhs-14", sourceId: "xiaohongshu", title: "五月穿搭", difficulty: "easy", snippet: "五月出游穿搭40图合集。", explanation: "季节词、出游穿搭和合集形式，都是小红书穿搭笔记的标准写法。" },
+  { id: "xhs-15", sourceId: "xiaohongshu", title: "提拉米苏", difficulty: "easy", snippet: "终极熟蛋黄版提拉米苏，被惊艳到了。", explanation: "“终极”“被惊艳到了”是小红书美食分享里很常见的情绪化表达。" },
+  { id: "xhs-16", sourceId: "xiaohongshu", title: "字母H组合", difficulty: "medium", snippet: "一个口诀秒懂。字母H的五大组合你都读对了吗？", explanation: "“秒懂”加学习干货输出，是小红书教育和语言学习类笔记常见写法。" },
+  { id: "xhs-17", sourceId: "xiaohongshu", title: "幸福两件事", difficulty: "hard", snippet: "一个人想幸福，必须得分清2件事。", explanation: "成长感悟和观点输出在小红书也很多，但这条更偏泛感悟，所以难度较高。" },
+  { id: "xhs-18", sourceId: "xiaohongshu", title: "In Paris", difficulty: "medium", snippet: "In Paris。POV：当你问我为何如此频繁地移动。", explanation: "中英混搭、POV 表达和旅行情绪分享，都很符合小红书生活方式内容。" },
+  { id: "xhs-19", sourceId: "xiaohongshu", title: "生活感家居", difficulty: "medium", snippet: "比起网感，我更爱生活感。", explanation: "“网感”和“生活感”的对比，是小红书家居和审美内容里很常见的表达。" },
+  { id: "xhs-20", sourceId: "xiaohongshu", title: "体态管理", difficulty: "medium", snippet: "练对了，体态会说话。Pilates Journey。", explanation: "体态管理和普拉提相关内容在小红书变美与运动赛道非常常见。" },
+  { id: "xhs-21", sourceId: "xiaohongshu", title: "埃及旅行", difficulty: "medium", snippet: "18图埃及旅行合集。这才是我想拍的游客照！", explanation: "旅行合集和“游客照”审美表达，是小红书高频的旅游内容形式。" },
+  { id: "xhs-22", sourceId: "xiaohongshu", title: "Color Walk", difficulty: "medium", snippet: "VLOG 旅行玩 color walk 真是太有趣啦！约会中找颜色。", explanation: "VLOG、color walk 和约会体验叙述都很符合小红书潮流生活方式内容。" },
+  { id: "xhs-23", sourceId: "xiaohongshu", title: "论文致谢", difficulty: "hard", snippet: "2023 本科毕业论文致谢；2026 硕士毕业论文致谢。", explanation: "时间对照加成长感表达，在小红书学习和毕业季内容里很常见，但平台特征稍弱。" },
+];
